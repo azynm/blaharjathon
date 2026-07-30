@@ -6,4 +6,4 @@ awful branch usage.
 Created by Zayn Malik, Aadi Deepchand, Lacksha Jeyabraba and Sophia Advincula in 24 hours for the 2026 SotonHack!
 
 # Hosted at:
-https://blahajathon-web-248495261189.europe-west2.run.app/
+Currently nowhere (ran out of GCP creds but will be back up in future!
